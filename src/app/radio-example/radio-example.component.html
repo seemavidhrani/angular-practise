@@ -1,0 +1,15 @@
+<p>radio-example works!</p>
+<h2>Radio </h2>
+
+<input type="radio" name="gender" value="male" [(ngModel)]="GenderName">male
+<input type="radio" name="gender" value="fmale" [(ngModel)]="GenderName">female
+<input type="radio" name="gender" value="oth"[(ngModel)]="GenderName">other
+
+<div>I am {{GenderName}}</div>
+
+@if(GenderName){
+  jj
+}
+<div *ngIf="GenderName">
+  heeh
+</div>
